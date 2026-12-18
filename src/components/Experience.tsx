@@ -28,7 +28,7 @@ const Experience = () => {
   return (
     <section id="experience" className="py-20 duration-[2000ms]" data-animate="true">
       <div className="container mx-auto px-6">
-        <h2 className="text-4xl font-bold text-center text-white mb-12">Experience</h2>
+        <h2 className="text-4xl font-bold text-center text-white mb-12">Work Experience</h2>
         <div className="max-w-3xl mx-auto">
           {experiences.map((exp, index) => (
             <ExperienceCard key={index} {...exp} />

@@ -21,22 +21,67 @@ const Projects: React.FC = () => {
 
   const projects: Project[] = [
     {
+      title: "GiftAI",
+      description:
+        "An AI gift assistant that turns a short chat into personalized gift picks, with reasons, order-by deadlines, and card notes.",
+      image: "./images/giftai.jpg",
+      technologies: [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "PostgreSQL",
+        "pgvector",
+        "SQLAlchemy",
+        "Angular",
+        "Typescript",
+        "Tailwind",
+        "Supabase",
+        "Docker",
+        "GitHub Actions"
+      ],
+      github: "https://github.com/akhilreddy6g/GiftAI",
+      live: "https://giftai-web.onrender.com",
+      metrics: {
+        products: "85K+",
+        "gifting rules": "77",
+        "vs. popularity baseline": "3x Recall@10",
+      },
+      timeline: [
+        {
+          date: "Jul 2026",
+          milestone: "Idea Shaping, Tech Stack Selection and Gifting Rulebook Curation",
+        },
+        {
+          date: "Aug 2026",
+          milestone: "Recommendation Pipeline, LangGraph Agent and Frontend Development",
+        },
+        { date: "Dec 2026", milestone: "Deployment and Website Launch" },
+      ],
+      challenges: [
+        "Hybrid Recommendations (Semantic Search + Collaborative Filtering) on Free-Tier Limits",
+        "Grounding the LLM Agent to Prevent Hallucinated Products",
+        "Cold Start for New Users Shopping for Someone Else",
+      ],
+      category: "fullstack",
+    },
+    {
       title: "Eventseasy",
       description:
-        "A one-stop platform to host, attend, and manage ceremonies—from invitations to live updates—ensuring a seamless, delightful, and memorable experience",
+        "An all-in-one platform to host, manage, and attend events, with personalized invitations, interactive maps, real-time chat, and shared media galleries.",
       image: "./images/ceremony.jpg",
       technologies: [
         "Java",
         "SpringBoot",
-        "Golang",
         "Typescript",
         "Next.js",
         "React",
+        "Golang",
         "MongoDB",
         "Kafka",
         "Redis",
         "Tailwind",
         "ShadcnUI",
+        "GitHub Actions"
       ],
       github: "https://github.com/akhilreddy6g/Eventseasy",
       live: "https://eventseasy.onrender.com/",
@@ -74,6 +119,7 @@ const Projects: React.FC = () => {
         "Express.js",
         "React",
         "PostgreSQL",
+        "GitHub Actions"
       ],
       github: "https://github.com/akhilreddy6g/Workspace",
       live: "https://workspace-eikp.onrender.com/",
@@ -97,31 +143,31 @@ const Projects: React.FC = () => {
       ],
       category: "fullstack",
     },
-    {
-      title: "Portfolio",
-      description:
-        "A portfolio application built using modern design principles and interactive UI",
-      image: "./images/portfolio.jpg",
-      technologies: ["React", "Typescript", "Tailwind CSS"],
-      github: "https://github.com/akhilreddy6g/Personal-Portfolio",
-      live: "https://akhil-reddy-gaddam.onrender.com/",
-      metrics: {
-        visits: "100+",
-        "Load Time": "< 2s",
-        uptime: "98%",
-      },
-      timeline: [
-        { date: "Oct 2024", milestone: "Project Initiation" },
-        { date: "Nov 2024", milestone: "Core structure Developed" },
-        { date: "Dec 2024", milestone: "Website Launch" },
-      ],
-      challenges: [
-        "Responsive Design for Access across any Device",
-        "Making the UI Interactive",
-        "Content Management and Performance Optimization",
-      ],
-      category: "frontend",
-    },
+    // {
+    //   title: "Portfolio",
+    //   description:
+    //     "A portfolio application built using modern design principles and interactive UI",
+    //   image: "./images/portfolio.jpg",
+    //   technologies: ["React", "Typescript", "Tailwind CSS"],
+    //   github: "https://github.com/akhilreddy6g/Personal-Portfolio",
+    //   live: "https://akhil-reddy-gaddam.onrender.com/",
+    //   metrics: {
+    //     visits: "100+",
+    //     "Load Time": "< 2s",
+    //     uptime: "98%",
+    //   },
+    //   timeline: [
+    //     { date: "Oct 2024", milestone: "Project Initiation" },
+    //     { date: "Nov 2024", milestone: "Core structure Developed" },
+    //     { date: "Dec 2024", milestone: "Website Launch" },
+    //   ],
+    //   challenges: [
+    //     "Responsive Design for Access across any Device",
+    //     "Making the UI Interactive",
+    //     "Content Management and Performance Optimization",
+    //   ],
+    //   category: "frontend",
+    // },
     // {
     //   title: 'Scholar Ops',
     //   description: 'An education management system with features like timetables, attendance tracking, and grade reports, ensuring seamless student-teacher interaction.',

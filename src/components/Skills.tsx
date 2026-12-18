@@ -9,23 +9,11 @@ const Skills = () => {
   const [viewMode, setViewMode] = useState<'proficiency' | 'projectQuota'>('proficiency');
 
   const skillCategories = {
-    'Frontend': [
-      { name: 'React', proficiency: 68, projectQuota: 75, icon: <FaReact color="#61DBFB" /> },
-      { name: 'Next.js', proficiency: 63, projectQuota: 65, icon: <SiNextdotjs color="#000000" /> },
-      { name: 'Javascript / TypeScript', proficiency: 65, projectQuota: 70, icon: <SiTypescript color="#3178C6" /> },
-      { name: 'Tailwind/CSS', proficiency: 60, projectQuota: 60, icon: <SiTailwindcss color="#38BDF8" /> }
-    ],
     'Backend': [
       { name: 'Java/Spring Boot', proficiency: 65, projectQuota: 55, icon: <FaJava color="#007396" /> },
       { name: 'Python / FastAPI / Flask', proficiency: 80, projectQuota: 70, icon: <FaPython color="#FFD43B" /> },
       { name: 'Node.js / Express / Nest', proficiency: 62, projectQuota: 60, icon: <FaNodeJs color="#8CC84B" /> },
       { name: 'Golang', proficiency: 55, projectQuota: 37, icon: <SiGoland color="#00ADD8" /> }
-    ],
-    'Database': [
-      { name: 'PostgreSQL', proficiency: 67, projectQuota: 72, icon: <SiPostgresql color="#336791" /> },
-      { name: 'MongoDB', proficiency: 62, projectQuota: 65, icon: <SiMongodb color="#47A248" /> },
-      { name: 'Redis', proficiency: 55, projectQuota: 40, icon: <SiRedis color="#D82C20" /> },
-      { name: 'MySQL', proficiency: 45, projectQuota: 25, icon: <SiMysql color="#4479A1" /> }
     ],
     'Cloud & DevOps': [
       { name: 'AWS', proficiency: 62, projectQuota: 60, icon: <FaAws color="#FF9900" /> },
@@ -38,6 +26,18 @@ const Skills = () => {
       { name: 'Jest', proficiency: 58, projectQuota: 55, icon: <SiJest color="#C21325" /> },
       { name: 'Cypress', proficiency: 52, projectQuota: 57, icon: <SiCypress color="black" /> },
       { name: 'JUnit', proficiency: 55, projectQuota: 40, icon: <SiJunit5 color="#25A162" /> }
+    ],
+    'Database': [
+      { name: 'PostgreSQL', proficiency: 67, projectQuota: 72, icon: <SiPostgresql color="#336791" /> },
+      { name: 'MongoDB', proficiency: 62, projectQuota: 65, icon: <SiMongodb color="#47A248" /> },
+      { name: 'Redis', proficiency: 55, projectQuota: 40, icon: <SiRedis color="#D82C20" /> },
+      { name: 'MySQL', proficiency: 45, projectQuota: 25, icon: <SiMysql color="#4479A1" /> }
+    ],
+    'Frontend': [
+      { name: 'React', proficiency: 68, projectQuota: 75, icon: <FaReact color="#61DBFB" /> },
+      { name: 'Next.js', proficiency: 63, projectQuota: 65, icon: <SiNextdotjs color="#000000" /> },
+      { name: 'Javascript / TypeScript', proficiency: 65, projectQuota: 70, icon: <SiTypescript color="#3178C6" /> },
+      { name: 'Tailwind/CSS', proficiency: 60, projectQuota: 60, icon: <SiTailwindcss color="#38BDF8" /> }
     ],
     'Tools': [
       { name: 'Git', proficiency: 75, projectQuota: 75, icon: <FaGit color="#F05032" /> },

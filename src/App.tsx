@@ -32,8 +32,8 @@ function App() {
       <main>
         <Hero />
         <Experience />
-        <Education />
         <Projects />
+        <Education />
         <Skills />
         <Contact />
       </main>
